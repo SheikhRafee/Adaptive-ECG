@@ -1,0 +1,495 @@
+{
+ "date": "2026-12-13T19:56:30",
+ "settings": {
+  "helper": {
+   "learning_rate": 0.1,
+   "max_leaf_nodes": 31,
+   "random_state": 0,
+   "early_stopping": false
+  },
+  "max_iter": 300,
+  "oof_folds": 5,
+  "n_lambdas": 200,
+  "bootstrap": 1000,
+  "aware_rows": 2000000,
+  "aware_tuples_total": 10771524,
+  "scenarios": [
+   "clean",
+   "M1",
+   "M2",
+   "M3",
+   "N1-mild",
+   "N1-strong",
+   "N2-mild",
+   "N2-strong",
+   "N1-severe",
+   "N1-extreme",
+   "N2-severe",
+   "N2-extreme"
+  ],
+  "test_fold_used": false
+ },
+ "sanity1_max_diff": 0.0,
+ "sanity2": {
+  "spearman_value": 1.0,
+  "spearman_risk": 1.0,
+  "max_diff_value": 0.0,
+  "max_diff_risk": 0.0,
+  "agent_full_cost3_f1": 0.7275542049814925,
+  "agent_full_cost3_f1_exp04": 0.7275542049814925,
+  "lambda3": 0.07825575487210823
+ },
+ "helper_time_min": {
+  "clean value (rebuilt)": 1.5341583490371704,
+  "clean risk (rebuilt)": 0.4535846630732218,
+  "aware value": 2.6889514485994974,
+  "aware keep/drop": 4.342554557323456,
+  "aware risk": 4.6524622996648155,
+  "aware no-em": 0.9189519087473551,
+  "paths": 0.5424198508262634,
+  "curves": 2.4047614971796674
+ },
+ "aware_checks": [
+  {
+   "scenario": "clean",
+   "rows": 123715,
+   "spearman_value": 0.1365524595924847,
+   "keepdrop_auroc_hurt": 0.49366454749337435,
+   "detector_auroc_hurt": 0.5104659180046023,
+   "share_hurt": 0.36198520793759853
+  },
+  {
+   "scenario": "M1",
+   "rows": 53707,
+   "spearman_value": 0.17085662218898598,
+   "keepdrop_auroc_hurt": 0.502801675665801,
+   "detector_auroc_hurt": 0.5099404298403781,
+   "share_hurt": 0.348706872474724
+  },
+  {
+   "scenario": "M2",
+   "rows": 22763,
+   "spearman_value": 0.18648467519114867,
+   "keepdrop_auroc_hurt": 0.5021883076629932,
+   "detector_auroc_hurt": 0.5100417253263045,
+   "share_hurt": 0.3500856653340948
+  },
+  {
+   "scenario": "M3",
+   "rows": 9130,
+   "spearman_value": 0.18693684467272295,
+   "keepdrop_auroc_hurt": 0.49922523350389314,
+   "detector_auroc_hurt": 0.4941110354559116,
+   "share_hurt": 0.33866374589266157
+  },
+  {
+   "scenario": "N1-mild",
+   "rows": 123868,
+   "spearman_value": 0.14256610571774886,
+   "keepdrop_auroc_hurt": 0.4978194836859485,
+   "detector_auroc_hurt": 0.5147037668316141,
+   "share_hurt": 0.3595440307424032
+  },
+  {
+   "scenario": "N1-strong",
+   "rows": 123972,
+   "spearman_value": 0.15385036601315835,
+   "keepdrop_auroc_hurt": 0.5110778046594577,
+   "detector_auroc_hurt": 0.5299625712833768,
+   "share_hurt": 0.35924240957635595
+  },
+  {
+   "scenario": "N2-mild",
+   "rows": 123727,
+   "spearman_value": 0.14361352187942075,
+   "keepdrop_auroc_hurt": 0.5022207725561054,
+   "detector_auroc_hurt": 0.5196121628537069,
+   "share_hurt": 0.36270175466955473
+  },
+  {
+   "scenario": "N2-strong",
+   "rows": 123712,
+   "spearman_value": 0.1578590052067027,
+   "keepdrop_auroc_hurt": 0.5239469433889861,
+   "detector_auroc_hurt": 0.5520169893742144,
+   "share_hurt": 0.3632953957578893
+  },
+  {
+   "scenario": "N1-severe",
+   "rows": 123538,
+   "spearman_value": 0.17788740364581113,
+   "keepdrop_auroc_hurt": 0.5413038917415528,
+   "detector_auroc_hurt": 0.5576751937754321,
+   "share_hurt": 0.3628033479577134
+  },
+  {
+   "scenario": "N1-extreme",
+   "rows": 123958,
+   "spearman_value": 0.2109703026806696,
+   "keepdrop_auroc_hurt": 0.5828085133793683,
+   "detector_auroc_hurt": 0.5897972994967202,
+   "share_hurt": 0.3680601494054438
+  },
+  {
+   "scenario": "N2-severe",
+   "rows": 123740,
+   "spearman_value": 0.20797259443006683,
+   "keepdrop_auroc_hurt": 0.5831014627858069,
+   "detector_auroc_hurt": 0.5884816655924858,
+   "share_hurt": 0.3646193631808631
+  },
+  {
+   "scenario": "N2-extreme",
+   "rows": 124170,
+   "spearman_value": 0.22489670161374029,
+   "keepdrop_auroc_hurt": 0.6338922980128121,
+   "detector_auroc_hurt": 0.6384669238357252,
+   "share_hurt": 0.38398969155190465
+  }
+ ],
+ "chosen_values_cost": {
+  "clean": {
+   "Agent-clean": {
+    "2": 0.14816710893832266,
+    "3": 0.07866116921057062,
+    "4": 0.04123489397255026
+   },
+   "Agent-clean + drop": {
+    "2": 0.15821860818108133,
+    "3": 0.08058848096198182,
+    "4": 0.04177341735243206
+   },
+   "Agent-aware": {
+    "2": 0.1324569248134768,
+    "3": 0.062062926921413325,
+    "4": 0.026865927975381565
+   },
+   "C2": {
+    "2": 0.18,
+    "3": 0.3,
+    "4": 0.44
+   },
+   "C2 + drop": {
+    "2": 0.17,
+    "3": 0.29,
+    "4": 0.43
+   }
+  },
+  "M1": {
+   "Agent-clean": {
+    "2": 0.14850879753205032,
+    "3": 0.07194316847839535,
+    "4": 0.03532482414838645
+   },
+   "Agent-clean + drop": {
+    "2": 0.15883559005044853,
+    "3": 0.07534134697974057,
+    "4": 0.03707315223899943
+   },
+   "Agent-aware": {
+    "2": 0.13169102584896392,
+    "3": 0.061122657126517876,
+    "4": 0.020797874999405858
+   },
+   "C2": {
+    "2": 0.17,
+    "3": 0.32,
+    "4": 0.48
+   },
+   "C2 + drop": {
+    "2": 0.16,
+    "3": 0.3,
+    "4": 0.47
+   }
+  },
+  "M2": {
+   "Agent-clean": {
+    "2": 0.146468242155622,
+    "3": 0.06730868613263175,
+    "4": 0.027728908121136597
+   },
+   "Agent-clean + drop": {
+    "2": 0.1533704625781457,
+    "3": 0.06973639502597215,
+    "4": 0.026101229346577243
+   },
+   "Agent-aware": {
+    "2": 0.12855271085722383,
+    "3": 0.05119277991541682,
+    "4": 0.012512814444513298
+   },
+   "C2": {
+    "2": 0.19,
+    "3": 0.36,
+    "4": 0.57
+   },
+   "C2 + drop": {
+    "2": 0.18,
+    "3": 0.35,
+    "4": 0.56
+   }
+  },
+  "M3": {
+   "Agent-clean": {
+    "2": 0.14590730885951664,
+    "3": 0.0552119334326617,
+    "4": 0.01167815322777134
+   },
+   "Agent-clean + drop": {
+    "2": 0.15053265396411986,
+    "3": 0.05721725514898042,
+    "4": 0.010559555741410709
+   },
+   "Agent-aware": {
+    "2": 0.12267814547122943,
+    "3": 0.03549319651221161,
+    "4": -0.006355578988116936
+   },
+   "C2": {
+    "2": 0.2,
+    "3": 0.41,
+    "4": 0.72
+   },
+   "C2 + drop": {
+    "2": 0.18,
+    "3": 0.4,
+    "4": 0.71
+   }
+  },
+  "N1-mild": {
+   "Agent-clean": {
+    "2": 0.1518711759651727,
+    "3": 0.07836752721861986,
+    "4": 0.041615702845343466
+   },
+   "Agent-clean + drop": {
+    "2": 0.1626761397120341,
+    "3": 0.0828149430184208,
+    "4": 0.044261261855986805
+   },
+   "Agent-aware": {
+    "2": 0.13514915357208115,
+    "3": 0.06498823824165442,
+    "4": 0.026984409104339913
+   },
+   "C2": {
+    "2": 0.18,
+    "3": 0.3,
+    "4": 0.44
+   },
+   "C2 + drop": {
+    "2": 0.17,
+    "3": 0.29,
+    "4": 0.42
+   }
+  },
+  "N1-strong": {
+   "Agent-clean": {
+    "2": 0.15123839133348893,
+    "3": 0.08241884316032257,
+    "4": 0.04418576084189678
+   },
+   "Agent-clean + drop": {
+    "2": 0.17077591237410872,
+    "3": 0.08590520748541017,
+    "4": 0.046298878537350846
+   },
+   "Agent-aware": {
+    "2": 0.14311675457199666,
+    "3": 0.07058491935382574,
+    "4": 0.03129684194398319
+   },
+   "C2": {
+    "2": 0.17,
+    "3": 0.29,
+    "4": 0.42
+   },
+   "C2 + drop": {
+    "2": 0.15,
+    "3": 0.28,
+    "4": 0.41
+   }
+  },
+  "N2-mild": {
+   "Agent-clean": {
+    "2": 0.15473719399478586,
+    "3": 0.08055552725516385,
+    "4": 0.04081534864465208
+   },
+   "Agent-clean + drop": {
+    "2": 0.1633378372704564,
+    "3": 0.08587328158281562,
+    "4": 0.04437441246443663
+   },
+   "Agent-aware": {
+    "2": 0.14097661888105262,
+    "3": 0.06833022018473409,
+    "4": 0.030554092862648458
+   },
+   "C2": {
+    "2": 0.17,
+    "3": 0.29,
+    "4": 0.43
+   },
+   "C2 + drop": {
+    "2": 0.16,
+    "3": 0.29,
+    "4": 0.41
+   }
+  },
+  "N2-strong": {
+   "Agent-clean": {
+    "2": 0.1555830054793826,
+    "3": 0.08402278565057564,
+    "4": 0.045686953599429064
+   },
+   "Agent-clean + drop": {
+    "2": 0.17679875210900975,
+    "3": 0.09492783881911063,
+    "4": 0.04814445979631113
+   },
+   "Agent-aware": {
+    "2": 0.1566195131097002,
+    "3": 0.07613252983620378,
+    "4": 0.037379537889705494
+   },
+   "C2": {
+    "2": 0.17,
+    "3": 0.29,
+    "4": 0.41
+   },
+   "C2 + drop": {
+    "2": 0.15,
+    "3": 0.27,
+    "4": 0.4
+   }
+  },
+  "N1-severe": {
+   "Agent-clean": {
+    "2": 0.15903883859290552,
+    "3": 0.0826920425360227,
+    "4": 0.04583496857752754
+   },
+   "Agent-clean + drop": {
+    "2": 0.18467966538428035,
+    "3": 0.09416703682598734,
+    "4": 0.05214331642392275
+   },
+   "Agent-aware": {
+    "2": 0.1550796068463488,
+    "3": 0.07444394670089843,
+    "4": 0.032513403425264265
+   },
+   "C2": {
+    "2": 0.16,
+    "3": 0.28,
+    "4": 0.4
+   },
+   "C2 + drop": {
+    "2": 0.14,
+    "3": 0.27,
+    "4": 0.39
+   }
+  },
+  "N1-extreme": {
+   "Agent-clean": {
+    "2": 0.1609375668133623,
+    "3": 0.08890077519356905,
+    "4": 0.048880335404795014
+   },
+   "Agent-clean + drop": {
+    "2": 0.1841894475097332,
+    "3": 0.0937723964789704,
+    "4": 0.051793051357544806
+   },
+   "Agent-aware": {
+    "2": 0.1546236212993387,
+    "3": 0.07789824536248069,
+    "4": 0.03493203483784019
+   },
+   "C2": {
+    "2": 0.17,
+    "3": 0.29,
+    "4": 0.4
+   },
+   "C2 + drop": {
+    "2": 0.15,
+    "3": 0.28,
+    "4": 0.41
+   }
+  },
+  "N2-severe": {
+   "Agent-clean": {
+    "2": 0.17023572462737266,
+    "3": 0.09484560972631881,
+    "4": 0.054637548445756745
+   },
+   "Agent-clean + drop": {
+    "2": 0.20962918054218832,
+    "3": 0.1130213052873034,
+    "4": 0.06471736765986093
+   },
+   "Agent-aware": {
+    "2": 0.18984902167739542,
+    "3": 0.09466390648379369,
+    "4": 0.04367188048722137
+   },
+   "C2": {
+    "2": 0.15,
+    "3": 0.26,
+    "4": 0.37
+   },
+   "C2 + drop": {
+    "2": 0.12,
+    "3": 0.24,
+    "4": 0.36
+   }
+  },
+  "N2-extreme": {
+   "Agent-clean": {
+    "2": 0.17154038499385574,
+    "3": 0.10398440348555399,
+    "4": 0.06241149178813751
+   },
+   "Agent-clean + drop": {
+    "2": 0.223579647279714,
+    "3": 0.12220947894468964,
+    "4": 0.06476638355484252
+   },
+   "Agent-aware": {
+    "2": 0.19418156711375292,
+    "3": 0.09535615422917368,
+    "4": 0.047647334215928566
+   },
+   "C2": {
+    "2": 0.14,
+    "3": 0.25,
+    "4": 0.36
+   },
+   "C2 + drop": {
+    "2": 0.11,
+    "3": 0.23,
+    "4": 0.36
+   }
+  }
+ },
+ "answers": [
+  "1. Trouble that hurts A team (3 photos) most (macro F1 drop from clean): N2-extreme +0.0903, N2-severe +0.0397, N1-extreme +0.0385, M3 +0.0328. Mean F1 drop over the 11 trouble scenarios, 3 photos: team +0.0231 vs student +0.0309; all available: team +0.0265 vs student +0.0254.",
+  "2. N1-mild, cost ~3: Agent-aware vs A team -0.0170 [-0.0331, +0.0003] (includes 0); vs A team + drop -0.0104 [-0.0271, +0.0078] (includes 0).",
+  "2. N1-strong, cost ~3: Agent-aware vs A team -0.0025 [-0.0188, +0.0138] (includes 0); vs A team + drop +0.0026 [-0.0150, +0.0190] (includes 0).",
+  "2. N2-mild, cost ~3: Agent-aware vs A team -0.0084 [-0.0230, +0.0063] (includes 0); vs A team + drop -0.0053 [-0.0199, +0.0102] (includes 0).",
+  "2. N2-strong, cost ~3: Agent-aware vs A team -0.0030 [-0.0185, +0.0134] (includes 0); vs A team + drop +0.0073 [-0.0092, +0.0255] (includes 0).",
+  "2. N1-severe, cost ~3: Agent-aware vs A team +0.0089 [-0.0090, +0.0275] (includes 0); vs A team + drop +0.0057 [-0.0127, +0.0229] (includes 0).",
+  "2. N1-extreme, cost ~3: Agent-aware vs A team +0.0189 [-0.0016, +0.0393] (includes 0); vs A team + drop +0.0013 [-0.0163, +0.0184] (includes 0).",
+  "2. N2-severe, cost ~3: Agent-aware vs A team +0.0052 [-0.0152, +0.0232] (includes 0); vs A team + drop +0.0112 [-0.0085, +0.0305] (includes 0).",
+  "2. N2-extreme, cost ~3: Agent-aware vs A team +0.0636 [+0.0428, +0.0848] (above 0); vs A team + drop +0.0182 [-0.0000, +0.0369] (includes 0).",
+  "3. Share of noisy leads kept at cost ~3 (Agent-aware vs A team + drop vs A team): N1-mild 0.34 vs 0.37 vs 0.41; N1-strong 0.29 vs 0.29 vs 0.38; N2-mild 0.34 vs 0.36 vs 0.37; N2-strong 0.30 vs 0.29 vs 0.37; N1-severe 0.18 vs 0.11 vs 0.39; N1-extreme 0.08 vs 0.01 vs 0.39; N2-severe 0.16 vs 0.10 vs 0.37; N2-extreme 0.09 vs 0.02 vs 0.37.",
+  "4. M1, cost ~3: A team 0.7220, Agent-clean 0.7214, Agent-aware 0.7102; Agent-aware vs A team -0.0118 [-0.0289, +0.0044].",
+  "4. M2, cost ~3: A team 0.7060, Agent-clean 0.7117, Agent-aware 0.7118; Agent-aware vs A team +0.0058 [-0.0115, +0.0236].",
+  "4. M3, cost ~3: A team 0.6940, Agent-clean 0.7116, Agent-aware 0.7046; Agent-aware vs A team +0.0106 [-0.0047, +0.0265].",
+  "5. ~90% coverage, passed to a human (noisy lead kept vs not) and class gap: N2-strong B team: 0.09 vs nan, gap 0.100; N2-strong B team + drop: 0.09 vs 0.08, gap 0.106; N2-strong C1: 0.21 vs 0.00, gap 0.163; N2-strong C1 + drop: 0.23 vs 0.01, gap 0.161; N2-strong Agent-aware + risk (cost ~3): 0.13 vs 0.05, gap 0.135; N2-strong Agent-aware + new confidence (cost ~3): 0.14 vs 0.07, gap 0.167; N2-extreme B team: 0.12 vs nan, gap 0.049; N2-extreme B team + drop: 0.16 vs 0.09, gap 0.122; N2-extreme C1: 0.21 vs 0.00, gap 0.119; N2-extreme C1 + drop: 0.28 vs 0.11, gap 0.167; N2-extreme Agent-aware + risk (cost ~3): 0.27 vs 0.07, gap 0.141; N2-extreme Agent-aware + new confidence (cost ~3): 0.17 vs 0.10, gap 0.136.",
+  "5. ~80% coverage, passed to a human (noisy lead kept vs not) and class gap: N2-strong B team: 0.20 vs nan, gap 0.272; N2-strong B team + drop: 0.19 vs 0.16, gap 0.237; N2-strong C1: 0.36 vs 0.00, gap 0.305; N2-strong C1 + drop: 0.37 vs 0.04, gap 0.307; N2-strong Agent-aware + risk (cost ~3): 0.26 vs 0.11, gap 0.285; N2-strong Agent-aware + new confidence (cost ~3): 0.27 vs 0.13, gap 0.288; N2-extreme B team: 0.21 vs nan, gap 0.122; N2-extreme B team + drop: 0.26 vs 0.18, gap 0.241; N2-extreme C1: 0.38 vs 0.00, gap 0.255; N2-extreme C1 + drop: 0.51 vs 0.17, gap 0.276; N2-extreme Agent-aware + risk (cost ~3): 0.45 vs 0.17, gap 0.298; N2-extreme Agent-aware + new confidence (cost ~3): 0.34 vs 0.19, gap 0.268.",
+  "6. Unseen noise (em records, 3 photos), Agent-aware-k vs Agent-aware-no-em-k vs A team: N1-strong 0.6904 vs 0.7001 vs 0.7095; N2-strong 0.6966 vs 0.7113 vs 0.7254; N1-severe 0.6922 vs 0.6771 vs 0.6680; N1-extreme 0.6985 vs 0.6581 vs 0.6278; N2-severe 0.6732 vs 0.6848 vs 0.6675; N2-extreme 0.6631 vs 0.6318 vs 0.6025.",
+  "7. Clean settings aimed at cost 3, real cost reached (Agent-aware / Agent-clean / C2): clean 2.92 / 2.96 / 2.88; M1 2.84 / 2.84 / 2.79; M2 2.81 / 2.74 / 2.67; M3 2.64 / 2.60 / 2.38; N1-mild 2.95 / 2.99 / 2.91; N1-strong 3.11 / 3.05 / 2.97; N2-mild 3.01 / 3.02 / 2.92; N2-strong 3.26 / 3.08 / 3.03; N1-severe 3.17 / 3.10 / 3.12; N1-extreme 3.22 / 3.24 / 3.22; N2-severe 3.42 / 3.28 / 3.38; N2-extreme 3.56 / 3.51 / 3.39."
+ ]
+}

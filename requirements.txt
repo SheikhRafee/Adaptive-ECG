@@ -1,0 +1,12 @@
+# Used with Python 3.13.
+# Install PyTorch with CUDA from https://pytorch.org first (pick your CUDA version).
+# The torch line below is the version we used (built for CUDA 13.4).
+numpy==2.5.4
+pandas==3.1.0
+scipy==1.18.1
+scikit-learn==1.6.1
+matplotlib==3.11.2
+torch==2.15.0
+wfdb==6.2.0
+kagglehub==1.0.3
+jupyter==1.1.1

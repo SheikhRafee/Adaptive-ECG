@@ -1,0 +1,29 @@
+# --- Data (download yourself, see README) ---
+ptb-xl-dataset/
+data/
+
+# --- Big generated files (rebuild by rerunning notebooks) ---
+*.npz
+*.pt
+*.pth
+*.ckpt
+
+# --- Old, unused code and caches ---
+cache/
+src/
+analysis/
+
+# --- The draft paper is shared separately ---
+*.pdf
+
+# --- Python / Jupyter / OS junk ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Secrets, just in case ---
+.env
+kaggle.json

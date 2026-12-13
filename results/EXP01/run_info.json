@@ -1,0 +1,290 @@
+{
+ "date": "2026-12-11T13:32:16",
+ "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+ "train_time_min": 18.59,
+ "settings": {
+  "sampling_rate": 100,
+  "leads": [
+   "I",
+   "II",
+   "V1",
+   "V2",
+   "V3",
+   "V4",
+   "V5",
+   "V6"
+  ],
+  "classes": [
+   "NORM",
+   "MI",
+   "STTC",
+   "CD",
+   "HYP"
+  ],
+  "train_folds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "val_fold": 9,
+  "test_fold_used": false,
+  "epochs": 40,
+  "batch_size": 128,
+  "learning_rate": 0.001,
+  "optimizer": "AdamW",
+  "weight_decay": 0.01,
+  "lr_schedule": "OneCycle",
+  "dropout": 0.3,
+  "seed": 0,
+  "n_train": 17111,
+  "n_val": 2156,
+  "n_parameters": 2250245
+ },
+ "history": [
+  {
+   "epoch": 1,
+   "loss": 0.5258952943190918,
+   "val_auroc_all8": 0.8301046453213514,
+   "val_auroc_random": 0.7689880362999697
+  },
+  {
+   "epoch": 2,
+   "loss": 0.42586430915609635,
+   "val_auroc_all8": 0.8789707671455563,
+   "val_auroc_random": 0.8355423829243989
+  },
+  {
+   "epoch": 3,
+   "loss": 0.3816451425914225,
+   "val_auroc_all8": 0.8957462518317983,
+   "val_auroc_random": 0.8602256140368088
+  },
+  {
+   "epoch": 4,
+   "loss": 0.3673058078420148,
+   "val_auroc_all8": 0.8969153000467971,
+   "val_auroc_random": 0.8601031363731563
+  },
+  {
+   "epoch": 5,
+   "loss": 0.3626039700553123,
+   "val_auroc_all8": 0.9054538119036659,
+   "val_auroc_random": 0.8705488700469861
+  },
+  {
+   "epoch": 6,
+   "loss": 0.35033767743326905,
+   "val_auroc_all8": 0.9010154752509903,
+   "val_auroc_random": 0.8653411473008816
+  },
+  {
+   "epoch": 7,
+   "loss": 0.34687931848801273,
+   "val_auroc_all8": 0.9080322533395755,
+   "val_auroc_random": 0.8750921711460918
+  },
+  {
+   "epoch": 8,
+   "loss": 0.34381814308590364,
+   "val_auroc_all8": 0.9092051490721762,
+   "val_auroc_random": 0.8784029521955723
+  },
+  {
+   "epoch": 9,
+   "loss": 0.33810198755004,
+   "val_auroc_all8": 0.9059276763790015,
+   "val_auroc_random": 0.8747474440242436
+  },
+  {
+   "epoch": 10,
+   "loss": 0.3362044664712131,
+   "val_auroc_all8": 0.9150868842042182,
+   "val_auroc_random": 0.883573272334117
+  },
+  {
+   "epoch": 11,
+   "loss": 0.3299966807340616,
+   "val_auroc_all8": 0.910898876344743,
+   "val_auroc_random": 0.8811579297942134
+  },
+  {
+   "epoch": 12,
+   "loss": 0.3264140492151345,
+   "val_auroc_all8": 0.9176547629280287,
+   "val_auroc_random": 0.8860025187826513
+  },
+  {
+   "epoch": 13,
+   "loss": 0.32381009261846805,
+   "val_auroc_all8": 0.9122751518763753,
+   "val_auroc_random": 0.8791335509673406
+  },
+  {
+   "epoch": 14,
+   "loss": 0.3198522606906046,
+   "val_auroc_all8": 0.9147803961300489,
+   "val_auroc_random": 0.8830793632781146
+  },
+  {
+   "epoch": 15,
+   "loss": 0.31473121722105,
+   "val_auroc_all8": 0.914943912757759,
+   "val_auroc_random": 0.8847104169919859
+  },
+  {
+   "epoch": 16,
+   "loss": 0.3149927053336028,
+   "val_auroc_all8": 0.919147782026695,
+   "val_auroc_random": 0.8899912349351358
+  },
+  {
+   "epoch": 17,
+   "loss": 0.31088034317736024,
+   "val_auroc_all8": 0.9166688211317819,
+   "val_auroc_random": 0.885674876813922
+  },
+  {
+   "epoch": 18,
+   "loss": 0.30909811537581094,
+   "val_auroc_all8": 0.9170366048794714,
+   "val_auroc_random": 0.8851392559351554
+  },
+  {
+   "epoch": 19,
+   "loss": 0.30258655410239715,
+   "val_auroc_all8": 0.9240022993942556,
+   "val_auroc_random": 0.8957938415815716
+  },
+  {
+   "epoch": 20,
+   "loss": 0.3044308556801014,
+   "val_auroc_all8": 0.9197391141332588,
+   "val_auroc_random": 0.8901200383097374
+  },
+  {
+   "epoch": 21,
+   "loss": 0.29964675600820906,
+   "val_auroc_all8": 0.9239337323147275,
+   "val_auroc_random": 0.8955835123736767
+  },
+  {
+   "epoch": 22,
+   "loss": 0.29777317006607074,
+   "val_auroc_all8": 0.9236315862139748,
+   "val_auroc_random": 0.8953639317241425
+  },
+  {
+   "epoch": 23,
+   "loss": 0.2938984883898542,
+   "val_auroc_all8": 0.9235220309155017,
+   "val_auroc_random": 0.8982987853482716
+  },
+  {
+   "epoch": 24,
+   "loss": 0.2909846798384059,
+   "val_auroc_all8": 0.9228296539918206,
+   "val_auroc_random": 0.8923900104570223
+  },
+  {
+   "epoch": 25,
+   "loss": 0.2866041995291052,
+   "val_auroc_all8": 0.9260734808050257,
+   "val_auroc_random": 0.8963442077849043
+  },
+  {
+   "epoch": 26,
+   "loss": 0.28326901057086845,
+   "val_auroc_all8": 0.925759640463683,
+   "val_auroc_random": 0.8960258930822823
+  },
+  {
+   "epoch": 27,
+   "loss": 0.2816988571230362,
+   "val_auroc_all8": 0.9247386992628644,
+   "val_auroc_random": 0.894907939775812
+  },
+  {
+   "epoch": 28,
+   "loss": 0.27846807028951753,
+   "val_auroc_all8": 0.9259808683266098,
+   "val_auroc_random": 0.897169123339156
+  },
+  {
+   "epoch": 29,
+   "loss": 0.27474919985125273,
+   "val_auroc_all8": 0.9255115519355496,
+   "val_auroc_random": 0.897564585585593
+  },
+  {
+   "epoch": 30,
+   "loss": 0.2714491578285005,
+   "val_auroc_all8": 0.9275808607250721,
+   "val_auroc_random": 0.896892393614678
+  },
+  {
+   "epoch": 31,
+   "loss": 0.26445998868437304,
+   "val_auroc_all8": 0.9236038456509164,
+   "val_auroc_random": 0.8963271135418622
+  },
+  {
+   "epoch": 32,
+   "loss": 0.26346000637653366,
+   "val_auroc_all8": 0.9260967136761453,
+   "val_auroc_random": 0.898234960230414
+  },
+  {
+   "epoch": 33,
+   "loss": 0.25463087111755045,
+   "val_auroc_all8": 0.9273920350599028,
+   "val_auroc_random": 0.9000336951057033
+  },
+  {
+   "epoch": 34,
+   "loss": 0.2526311722565182,
+   "val_auroc_all8": 0.9258789024320058,
+   "val_auroc_random": 0.8974682552022681
+  },
+  {
+   "epoch": 35,
+   "loss": 0.2466966835509246,
+   "val_auroc_all8": 0.9272235637867778,
+   "val_auroc_random": 0.9000552896509898
+  },
+  {
+   "epoch": 36,
+   "loss": 0.24205728753661854,
+   "val_auroc_all8": 0.9255109559787605,
+   "val_auroc_random": 0.8975608527629697
+  },
+  {
+   "epoch": 37,
+   "loss": 0.2371411524409547,
+   "val_auroc_all8": 0.9263031779816187,
+   "val_auroc_random": 0.8981596033450037
+  },
+  {
+   "epoch": 38,
+   "loss": 0.233469190013401,
+   "val_auroc_all8": 0.9261266427979205,
+   "val_auroc_random": 0.8983769198810672
+  },
+  {
+   "epoch": 39,
+   "loss": 0.23403627942239763,
+   "val_auroc_all8": 0.9257844618167759,
+   "val_auroc_random": 0.8979281029780111
+  },
+  {
+   "epoch": 40,
+   "loss": 0.2288679834519477,
+   "val_auroc_all8": 0.9256786768250885,
+   "val_auroc_random": 0.8975951203269753
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+version,group,SNR_dB,n_leads,share_flagged
+version 1,clean leads (tune half),,8752,0.028222120658135282
+version 1,clean leads (test half),,8496,0.031073446327683617
+version 1,"noisy leads, bw",6.0,1077,0.03064066852367688
+version 1,"noisy leads, ma",6.0,1040,0.07884615384615384
+version 1,"noisy leads, em",6.0,1069,0.026192703461178673
+version 1,"noisy leads, all",6.0,3186,0.04488386691776522
+version 1,"noisy leads, bw",0.0,1024,0.06640625
+version 1,"noisy leads, ma",0.0,1042,0.2840690978886756
+version 1,"noisy leads, em",0.0,1120,0.03571428571428571
+version 1,"noisy leads, all",0.0,3186,0.12680477087256747
+version 1,"noisy leads, bw",-6.0,1081,0.5235892691951897
+version 1,"noisy leads, ma",-6.0,1086,0.5027624309392266
+version 1,"noisy leads, em",-6.0,1019,0.16879293424926398
+version 1,"noisy leads, all",-6.0,3186,0.4030131826741996
+version 1,"noisy leads, bw",-12.0,1015,0.9536945812807882
+version 1,"noisy leads, ma",-12.0,1052,0.8422053231939164
+version 1,"noisy leads, em",-12.0,1119,0.6532618409294012
+version 1,"noisy leads, all",-12.0,3186,0.8113622096672944
+version 2,clean leads (tune half),,8752,0.030050274223034735
+version 2,clean leads (test half),,8496,0.03083804143126177
+version 2,"noisy leads, bw",6.0,1077,0.04178272980501393
+version 2,"noisy leads, ma",6.0,1040,0.07115384615384615
+version 2,"noisy leads, em",6.0,1069,0.05425631431244153
+version 2,"noisy leads, all",6.0,3186,0.05555555555555555
+version 2,"noisy leads, bw",0.0,1024,0.1669921875
+version 2,"noisy leads, ma",0.0,1042,0.4760076775431862
+version 2,"noisy leads, em",0.0,1120,0.10178571428571428
+version 2,"noisy leads, all",0.0,3186,0.24513496547394853
+version 2,"noisy leads, bw",-6.0,1081,0.7567067530064755
+version 2,"noisy leads, ma",-6.0,1086,0.9640883977900553
+version 2,"noisy leads, em",-6.0,1019,0.5623159960745829
+version 2,"noisy leads, all",-6.0,3186,0.7652228499686127
+version 2,"noisy leads, bw",-12.0,1015,0.9970443349753695
+version 2,"noisy leads, ma",-12.0,1052,0.9990494296577946
+version 2,"noisy leads, em",-12.0,1119,0.8588025022341377
+version 2,"noisy leads, all",-12.0,3186,0.9491525423728814
+"version 2, no em",clean leads (tune half),,8752,0.030050274223034735
+"version 2, no em",clean leads (test half),,8496,0.03260357815442561
+"version 2, no em","noisy leads, bw",6.0,1077,0.03806870937790158
+"version 2, no em","noisy leads, ma",6.0,1040,0.06442307692307692
+"version 2, no em","noisy leads, em",6.0,1069,0.042095416276894296
+"version 2, no em","noisy leads, all",6.0,3186,0.0480225988700565
+"version 2, no em","noisy leads, bw",0.0,1024,0.1484375
+"version 2, no em","noisy leads, ma",0.0,1042,0.491362763915547
+"version 2, no em","noisy leads, em",0.0,1120,0.05714285714285714
+"version 2, no em","noisy leads, all",0.0,3186,0.22849968612680477
+"version 2, no em","noisy leads, bw",-6.0,1081,0.8501387604070305
+"version 2, no em","noisy leads, ma",-6.0,1086,0.9530386740331491
+"version 2, no em","noisy leads, em",-6.0,1019,0.3297350343473994
+"version 2, no em","noisy leads, all",-6.0,3186,0.7187696170747018
+"version 2, no em","noisy leads, bw",-12.0,1015,1.0
+"version 2, no em","noisy leads, ma",-12.0,1052,0.9980988593155894
+"version 2, no em","noisy leads, em",-12.0,1119,0.6907953529937444
+"version 2, no em","noisy leads, all",-12.0,3186,0.8907721280602636

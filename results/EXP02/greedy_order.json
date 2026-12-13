@@ -1,0 +1,13 @@
+{
+ "greedy_order": [
+  "V5",
+  "V1",
+  "II",
+  "I",
+  "V2",
+  "V3",
+  "V6",
+  "V4"
+ ],
+ "chosen_on": "tune half, macro AUROC"
+}
